@@ -3,7 +3,7 @@
 
 package:
   name: r-fwdselect
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8878811c3194192af4054e7c9339ca50cee26c0e6c4364fe3fcc0e959e0f9a43
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
